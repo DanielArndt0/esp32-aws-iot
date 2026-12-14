@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived repository**
+>
+> This repository has been archived and is retained for historical reference only. Active development has moved to [mcc-embedded/esp32-aws](https://github.com/mcc-embedded/esp32-aws). Please use the organization repository for current development and updates.
+>
+<!-- mcc-archive-notice -->
 # ESP32 AWS IoT Core Example
 
 A basic ESP32 example for publishing device telemetry to AWS IoT Core over MQTT with mutual TLS authentication. Built with the Arduino framework and PlatformIO.
